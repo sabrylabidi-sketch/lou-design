@@ -1,0 +1,55 @@
+.bande-carousel {
+  overflow: hidden;
+  width: 100%;
+  background: #fff;
+}
+
+.bande-track {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  animation: scroll 20s linear infinite;
+}
+
+
+.bande-track img {
+  height: 100px;     
+  width: auto;
+  flex-shrink: 0;    
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+.section {
+  margin: 80px 0;
+}
+
+.section-lg {
+  margin: 180px 0;
+}
+.card{
+    background-color:#483C32;
+    color: #fff;
+}
+.section-divider {
+  
+  background: #483C32;
+  color: #fff;
+
+}
+  
+.section-lg {
+  padding: 40px 0;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+}
